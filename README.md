@@ -2,6 +2,8 @@
 
 A personal AI assistant CLI that controls Google services and your browser. Powered by Claude — no MCP, no frameworks.
 
+Google Workspace access (Gmail, Calendar, Sheets, Slides) is handled directly via the Google API Python Client and standard OAuth 2.0. No MCP server, no plugin, no middleware — just your credentials and the API.
+
 ## What it can do
 
 - **Gmail** — search, read, send, draft, manage emails
